@@ -1,0 +1,6 @@
+Welcome to the lemmy-search wiki!
+
+API Documentation
+* Search
+  * Posts
+  * Communities
