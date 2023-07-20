@@ -2,5 +2,5 @@ Welcome to the lemmy-search wiki!
 
 API Documentation
 * Search
-  * Posts
+  * [[Posts||Search Posts]]
   * Communities
